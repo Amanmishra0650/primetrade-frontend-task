@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+/* simple focus ring */
+*:focus-visible { outline: 2px solid rgba(148,163,184,0.9); outline-offset: 2px; }
